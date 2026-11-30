@@ -706,5 +706,17 @@
     "source_url": "https://getyoutubetranscript.com/pricing",
     "verified_on": "2026-11-15",
     "lifetime": true
+  },
+  {
+    "name": "HOL Guard",
+    "url": "https://hol.org/guard",
+    "category": "Developer tools & APIs",
+    "description": "A firewall for AI agents that checks agent tool calls before they run.",
+    "deal": "30% off with code PROTECT-YOUR-AGENT",
+    "code": "PROTECT-YOUR-AGENT",
+    "ends": "not stated",
+    "source_url": "https://hol.org/guard",
+    "verified_on": "2026-11-29",
+    "lifetime": false
   }
 ]
