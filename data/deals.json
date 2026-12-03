@@ -706,5 +706,17 @@
     "source_url": "https://getyoutubetranscript.com/pricing",
     "verified_on": "2026-11-15",
     "lifetime": true
+  },
+  {
+    "name": "Taskade",
+    "url": "https://www.taskade.com/pricing",
+    "category": "AI tools",
+    "description": "Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace.",
+    "deal": "30% off first invoice on yearly plan for new subscribers",
+    "code": "CYBER",
+    "ends": "2026-12-31",
+    "source_url": "https://www.taskade.com/pricing",
+    "verified_on": "2026-12-03",
+    "lifetime": false
   }
 ]
