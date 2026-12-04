@@ -706,5 +706,17 @@
     "source_url": "https://getyoutubetranscript.com/pricing",
     "verified_on": "2026-11-15",
     "lifetime": true
+  },
+  {
+    "name": "Scanify",
+    "url": "https://scanify.to",
+    "category": "Developer tools & APIs",
+    "description": "URL, file and IP scanner for phishing and malware checks.",
+    "deal": "Christmas: 30% off monthly Pro, $6.99/month for 3 months, then $10/month (CHRISTMASPRO); 50% off Lifetime Pro, $59 to $29.50 (CHRISTMAS); 50% off the 7-day pass, $5 to $2.50 (CHRISTMASPASS). Ends January 9, 2027 (UTC).",
+    "code": "CHRISTMASPRO",
+    "ends": "2027-01-09",
+    "source_url": "https://scanify.to/pricing",
+    "verified_on": "2026-12-04",
+    "lifetime": false
   }
 ]
