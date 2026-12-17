@@ -2,7 +2,7 @@
 
 > Black Friday and Cyber Monday 2026 deals on AI tools, developer tools and APIs, creator and design tools, and productivity software. Every deal is checked on the vendor's own page, with the source linked.
 
-**15 deals** · **2 lifetime deals** · Deals past their end date removed 2026-12-14; undated deals last checked 2026-11-15
+**16 deals** · **2 lifetime deals** · Deals past their end date removed 2026-12-14; undated deals last checked 2026-11-15
 
 ⭐ Star this repo to find it again next November. Know a deal that's missing? [Add it](CONTRIBUTING.md), it takes two minutes.
 
@@ -10,7 +10,7 @@
 
 ## Contents
 
-- [AI tools](#ai-tools) (3)
+- [AI tools](#ai-tools) (4)
 - [Developer tools & APIs](#developer-tools--apis) (5)
 - [Creator, video & design](#creator-video--design) (2)
 - [Productivity, SEO & marketing](#productivity-seo--marketing) (5)
@@ -21,6 +21,7 @@
 |---|---|---|---|---|
 | [Pictory](https://pictory.ai/) | AI video creator that turns scripts and articles into videos. | 50% off Professional annual ($29.50/mo, was $59) ([source](https://pictory.ai/pricing)) | `BLACKFRIDAY2026` | not stated |
 | [Pixara](https://www.pixara.ai/) | Workspace for AI image, video and voiceover generation with multiple models. | 70% off PRO and Ultimate annual plans ([source](https://www.pixara.ai/blogs/best-black-friday-ai-deals-2026)) | No code needed | not stated |
+| [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace. | 30% off the first year of a yearly plan for new subscribers ([source](https://www.taskade.com/pricing)) | `CYBER` | 2026-12-31 |
 | [Wiredesk](https://wiredesk.ai) | AI support agents for chat, phone and email that learn from your help center. | 30% off Growth or Scale for the first year ([source](https://wiredesk.ai/pricing)) | `BLACKFRIDAY2026` | not stated |
 
 ## Developer tools & APIs
