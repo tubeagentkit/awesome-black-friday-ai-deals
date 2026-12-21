@@ -13,7 +13,7 @@ The rules are short: the deal must be live, stated on a page the vendor controls
 - No affiliate links, no paid placements, no "up to 90% off" without a source.
 - Expired deals are removed after Cyber Monday; next year's deals go into the same list.
 
-Maintained by the team behind [GetYouTubeTranscript](https://getyoutubetranscript.com). Our own entry is in the list and labelled as ours; every other entry is unaffiliated.
+Maintained by the team behind [GetYouTubeTranscript](https://getyoutubetranscript.com). Every entry in the list is unaffiliated.
 
 ## License
 

@@ -2,7 +2,7 @@
 
 > Black Friday and Cyber Monday 2026 deals on AI tools, developer tools and APIs, creator and design tools, and productivity software. Every deal is checked on the vendor's own page, with the source linked.
 
-**{{COUNT}} deals** · **{{LIFETIME}} lifetime deals** · Last checked 2026-11-15
+**{{COUNT}} deals** · **{{LIFETIME}} lifetime deals** · Deals past their end date removed 2026-12-14; undated deals last checked 2026-11-15
 
 ⭐ Star this repo to find it again next November. Know a deal that's missing? [Add it](CONTRIBUTING.md), it takes two minutes.
 
