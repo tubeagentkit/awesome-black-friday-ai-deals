@@ -142,5 +142,17 @@
     "source_url": "https://backlinkgenie.com/black-friday/",
     "verified_on": "2026-12-24",
     "lifetime": false
+  },
+  {
+    "name": "Wishbar",
+    "url": "https://wishbar.app",
+    "category": "AI tools",
+    "description": "Build Mac widgets for the menu bar: describe what you want and your own ChatGPT or Claude builds it, no coding needed.",
+    "deal": "40% off every one-time licence: 1 Mac $21 (was $39), 2 Macs $27 (was $49), 5 Macs $41 (was $69)",
+    "code": null,
+    "ends": "not stated",
+    "source_url": "https://wishbar.app/pricing",
+    "verified_on": "2026-12-24",
+    "lifetime": false
   }
 ]
