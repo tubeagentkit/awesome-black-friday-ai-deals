@@ -118,5 +118,29 @@
     "source_url": "https://www.taskade.com/pricing",
     "verified_on": "2026-12-24",
     "lifetime": false
+  },
+  {
+    "name": "AdverseMonitor",
+    "url": "https://adversemonitor.com/",
+    "category": "Developer tools & APIs",
+    "description": "Dashboard and read API for searching publicly posted cyber-incident claims by domain.",
+    "deal": "40% to 60% off the first year of yearly MSSP plans (MSSP Pro $1,396, was $3,490)",
+    "code": null,
+    "ends": "2027-01-01",
+    "source_url": "https://adversemonitor.com/black-friday",
+    "verified_on": "2026-12-24",
+    "lifetime": false
+  },
+  {
+    "name": "BacklinkGenie",
+    "url": "https://backlinkgenie.com",
+    "category": "Productivity, SEO & marketing",
+    "description": "AI agent that finds posts where a product fits, pitches the editors and checks that won links stay live.",
+    "deal": "50% off yearly or 30% off monthly plans, for as long as you stay subscribed",
+    "code": null,
+    "ends": "2026-12-31",
+    "source_url": "https://backlinkgenie.com/black-friday/",
+    "verified_on": "2026-12-24",
+    "lifetime": false
   }
 ]
