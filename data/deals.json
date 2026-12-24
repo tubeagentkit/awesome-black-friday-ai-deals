@@ -82,5 +82,17 @@
     "source_url": "https://zxclip.com",
     "verified_on": "2026-12-24",
     "lifetime": false
+  },
+  {
+    "name": "Scanify",
+    "url": "https://scanify.to",
+    "category": "Developer tools & APIs",
+    "description": "URL, file and IP scanner for phishing and malware checks.",
+    "deal": "50% off Lifetime Pro, $14.50 once (was $29)",
+    "code": "HOLIDAY",
+    "ends": "2027-01-01",
+    "source_url": "https://scanify.to/checkout?plan=lifetime&code=HOLIDAY",
+    "verified_on": "2026-12-24",
+    "lifetime": true
   }
 ]
