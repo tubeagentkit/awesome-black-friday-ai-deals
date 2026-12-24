@@ -106,5 +106,17 @@
     "source_url": "https://apxy.dev/",
     "verified_on": "2026-12-24",
     "lifetime": false
+  },
+  {
+    "name": "Taskade",
+    "url": "https://www.taskade.com/pricing",
+    "category": "AI tools",
+    "description": "Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace.",
+    "deal": "30% off the first year of a yearly plan for new subscribers",
+    "code": "CYBER",
+    "ends": "2026-12-31",
+    "source_url": "https://www.taskade.com/pricing",
+    "verified_on": "2026-12-24",
+    "lifetime": false
   }
 ]
