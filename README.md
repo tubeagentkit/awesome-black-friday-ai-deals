@@ -2,7 +2,7 @@
 
 > Black Friday and Cyber Monday 2026 deals on AI tools, developer tools and APIs, creator and design tools, and productivity software. Every deal is checked on the vendor's own page, with the source linked.
 
-**12 deals** · **1 lifetime deals** · Every deal re-checked on the vendor's page 2026-12-24; ended deals removed
+**13 deals** · **1 lifetime deals** · Every deal re-checked on the vendor's page 2026-12-24; ended deals removed
 
 ⭐ Star this repo to find it again next November. Know a deal that's missing? [Add it](CONTRIBUTING.md), it takes two minutes.
 
@@ -10,7 +10,7 @@
 
 ## Contents
 
-- [AI tools](#ai-tools) (3)
+- [AI tools](#ai-tools) (4)
 - [Developer tools & APIs](#developer-tools--apis) (5)
 - [Creator, video & design](#creator-video--design) (0)
 - [Productivity, SEO & marketing](#productivity-seo--marketing) (4)
@@ -22,6 +22,7 @@
 | [Pictory](https://pictory.ai/) | AI video creator that turns scripts and articles into videos. | 40% off Professional annual ($35/mo, was $59) ([source](https://pictory.ai/pricing)) | No code needed | not stated |
 | [Pixara](https://www.pixara.ai/) | Workspace for AI image, video and voiceover generation with multiple models. | 70% off PRO and Ultimate annual plans ([source](https://www.pixara.ai/blogs/best-black-friday-ai-deals-2026)) | No code needed | not stated |
 | [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a hosted app with agents, tasks, notes, and automations in one workspace. | 30% off the first year of a yearly plan for new subscribers ([source](https://www.taskade.com/pricing)) | `CYBER` | 2026-12-31 |
+| [Wishbar](https://wishbar.app) | Build Mac widgets for the menu bar: describe what you want and your own ChatGPT or Claude builds it, no coding needed. | 40% off every one-time licence: 1 Mac $21 (was $39), 2 Macs $27 (was $49), 5 Macs $41 (was $69) ([source](https://wishbar.app/pricing)) | No code needed | not stated |
 
 ## Developer tools & APIs
 
