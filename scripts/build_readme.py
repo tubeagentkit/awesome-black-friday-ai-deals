@@ -70,7 +70,8 @@ def validate(deals: list) -> list[str]:
 
 def render(deals: list) -> str:
     lifetime = sum(1 for d in deals if d.get("lifetime"))
-    parts = [HEADER.read_text(encoding="utf-8").rstrip("\n").replace("{{COUNT}}", str(len(deals))).replace("{{LIFETIME}}", str(lifetime)), ""]
+    lifetime_note = f" · **{lifetime} lifetime deal{'' if lifetime == 1 else 's'}**" if lifetime else ""
+    parts = [HEADER.read_text(encoding="utf-8").rstrip("\n").replace("{{COUNT}}", str(len(deals))).replace("{{LIFETIME}}", lifetime_note), ""]
     parts.append("## Contents\n")
     for category in CATEGORIES:
         count = sum(1 for d in deals if d["category"] == category)

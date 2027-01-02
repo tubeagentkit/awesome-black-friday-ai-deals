@@ -84,18 +84,6 @@
     "lifetime": false
   },
   {
-    "name": "Scanify",
-    "url": "https://scanify.to",
-    "category": "Developer tools & APIs",
-    "description": "URL, file and IP scanner for phishing and malware checks.",
-    "deal": "50% off Lifetime Pro, $14.50 once (was $29)",
-    "code": "HOLIDAY",
-    "ends": "2027-01-01",
-    "source_url": "https://scanify.to/checkout?plan=lifetime&code=HOLIDAY",
-    "verified_on": "2027-01-01",
-    "lifetime": true
-  },
-  {
     "name": "APXY",
     "url": "https://apxy.dev/",
     "category": "Developer tools & APIs",
@@ -104,18 +92,6 @@
     "code": "APXY2026",
     "ends": "not stated",
     "source_url": "https://apxy.dev/",
-    "verified_on": "2027-01-01",
-    "lifetime": false
-  },
-  {
-    "name": "AdverseMonitor",
-    "url": "https://adversemonitor.com/",
-    "category": "Developer tools & APIs",
-    "description": "Dashboard and read API for searching publicly posted cyber-incident claims by domain.",
-    "deal": "40% to 60% off the first year of yearly MSSP plans (MSSP Pro $1,396, was $3,490)",
-    "code": null,
-    "ends": "2027-01-01",
-    "source_url": "https://adversemonitor.com/black-friday",
     "verified_on": "2027-01-01",
     "lifetime": false
   },
